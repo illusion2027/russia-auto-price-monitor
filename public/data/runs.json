@@ -1,40 +1,5 @@
 [
   {
-    "at": "2026-11-18T15:34:15+00:00",
-    "brand_id": "geely",
-    "status": "needs_review",
-    "offers_count": 0,
-    "reason": "NeedsReview: Official page reachable; 1 candidate price documents; year/trim/conditions parser pending review"
-  },
-  {
-    "at": "2026-11-18T15:34:17+00:00",
-    "brand_id": "haval",
-    "status": "partial_success",
-    "offers_count": 1,
-    "reason": null
-  },
-  {
-    "at": "2026-11-18T15:34:18+00:00",
-    "brand_id": "tenet",
-    "status": "needs_review",
-    "offers_count": 0,
-    "reason": "NeedsReview: T7 RRP minus stated trade-in benefit does not equal promotion"
-  },
-  {
-    "at": "2026-11-18T15:34:23+00:00",
-    "brand_id": "changan",
-    "status": "needs_review",
-    "offers_count": 0,
-    "reason": "NeedsReview: Official page reachable; 0 candidate price documents; year/trim/conditions parser pending review"
-  },
-  {
-    "at": "2026-11-18T15:34:24+00:00",
-    "brand_id": "hongqi",
-    "status": "needs_review",
-    "offers_count": 0,
-    "reason": "NeedsReview: Official page reachable; 11 candidate price documents; year/trim/conditions parser pending review"
-  },
-  {
     "at": "2026-11-19T15:40:14+00:00",
     "brand_id": "geely",
     "status": "needs_review",
@@ -694,6 +659,41 @@
   },
   {
     "at": "2026-12-08T18:12:12+00:00",
+    "brand_id": "hongqi",
+    "status": "needs_review",
+    "offers_count": 0,
+    "reason": "NeedsReview: Official page reachable; 11 candidate price documents; year/trim/conditions parser pending review"
+  },
+  {
+    "at": "2026-12-09T20:46:23+00:00",
+    "brand_id": "geely",
+    "status": "needs_review",
+    "offers_count": 0,
+    "reason": "NeedsReview: Official page reachable; 1 candidate price documents; year/trim/conditions parser pending review"
+  },
+  {
+    "at": "2026-12-09T20:46:25+00:00",
+    "brand_id": "haval",
+    "status": "partial_success",
+    "offers_count": 1,
+    "reason": null
+  },
+  {
+    "at": "2026-12-09T20:46:27+00:00",
+    "brand_id": "tenet",
+    "status": "needs_review",
+    "offers_count": 0,
+    "reason": "NeedsReview: T7 RRP minus stated trade-in benefit does not equal promotion"
+  },
+  {
+    "at": "2026-12-09T20:46:32+00:00",
+    "brand_id": "changan",
+    "status": "needs_review",
+    "offers_count": 0,
+    "reason": "NeedsReview: Official page reachable; 0 candidate price documents; year/trim/conditions parser pending review"
+  },
+  {
+    "at": "2026-12-09T20:46:35+00:00",
     "brand_id": "hongqi",
     "status": "needs_review",
     "offers_count": 0,
